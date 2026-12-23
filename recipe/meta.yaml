@@ -3,7 +3,7 @@
 
 package:
   name: r-indicspecies
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6e910e70df4b52adf665ae8b58a5e6250343568c2a6bb3fa56e23e6102573e62
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
